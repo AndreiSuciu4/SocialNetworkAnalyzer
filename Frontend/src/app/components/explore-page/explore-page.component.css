@@ -1,0 +1,92 @@
+.search-container {
+  position: relative;
+  width: 100%;
+  max-width: 500px;
+  margin-bottom: 20px;
+}
+
+.search-bar {
+  width: 100%;
+  padding: 10px 15px 10px 40px;
+  border: none;
+  border-radius: 12px;
+  background-color: #f0f0f0;
+  font-size: 16px;
+  color: #333;
+  outline: none;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  transition: all 0.2s ease-in-out;
+}
+
+.search-bar:focus {
+  background-color: #ffffff;
+  box-shadow: 0 0 0 2px #007bff;
+}
+
+.search-icon {
+  position: absolute;
+  top: 50%;
+  left: 12px;
+  transform: translateY(-50%);
+  color: #666;
+  font-size: 18px;
+}
+
+.search-result {
+  margin-left: 1rem;
+}
+
+.users {
+  margin-bottom: 1.2rem;
+}
+
+.user-info {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 0.5rem;
+}
+
+.name {
+  font-weight: bold;
+}
+
+.follow-btn {
+  margin-left: auto;
+  border-radius: 20px;
+  height: 30px;
+}
+
+.tweet {
+  display: flex;
+  padding: 1rem;
+  gap: 1rem;
+  border-bottom: 1px solid #e6ecf0;
+  background: white;
+}
+
+.tweet-content {
+  flex: 1;
+}
+
+.tweet-header {
+  font-weight: bold;
+  font-size: 0.9rem;
+}
+
+.username {
+  color: gray;
+  font-weight: normal;
+  margin-left: 0.5rem;
+}
+
+.tweet-text {
+  margin-top: 0.25rem;
+  font-size: 1rem;
+}
+
+.retweet-button {
+  background: none;
+  border: none;
+  color: #555;
+}

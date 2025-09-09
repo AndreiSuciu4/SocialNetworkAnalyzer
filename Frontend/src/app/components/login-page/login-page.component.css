@@ -1,0 +1,36 @@
+.login-page {
+  background-image: url('/login-logo.png');
+  background-size: cover;
+  background-position: center;
+  height: 100vh;
+}
+
+.login-container {
+  height: 100%;
+  display: flex;
+  justify-content: right;
+  align-items: center;
+  margin-right: 14rem;
+}
+
+.buttons {
+  margin-top: 4rem;
+}
+
+p-card {
+  width: 30rem;
+  min-height: 25rem;
+  padding: 30px;
+  box-shadow: 0 20px 10px rgba(0,0,0,0.8);
+}
+
+.p-field {
+  margin-bottom: 1rem;
+  display: flex;
+  flex-direction: column;
+}
+
+button {
+  margin-right: 0.5rem;
+}
+

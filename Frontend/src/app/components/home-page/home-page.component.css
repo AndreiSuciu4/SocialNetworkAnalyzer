@@ -1,0 +1,81 @@
+.tweet-box {
+  display: flex;
+  padding: 1rem;
+  border-bottom: 1px solid #e6ecf0;
+  background: white;
+  height: 8rem;
+}
+
+.tweet-box textarea {
+  flex: 1;
+  border: none;
+  resize: none;
+  font-size: 1rem;
+  outline: none;
+  padding-left: 1rem;
+}
+
+.tweet-box-footer {
+  padding-left: 1rem;
+  padding-right: 1rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid #e6ecf0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.tweet-button {
+  background-color: #1da1f2;
+  color: white;
+  border-radius: 20px;
+}
+
+.tweet {
+  display: flex;
+  padding: 1rem;
+  gap: 1rem;
+  border-bottom: 1px solid #e6ecf0;
+  background: white;
+}
+
+.tweet-content {
+  flex: 1;
+}
+
+.tweet-header {
+  font-weight: bold;
+  font-size: 0.9rem;
+}
+
+.username {
+  color: gray;
+  font-weight: normal;
+  margin-left: 0.5rem;
+}
+
+.tweet-text {
+  margin-top: 0.25rem;
+  font-size: 1rem;
+}
+
+.retweet-button {
+  background: none;
+  border: none;
+  color: #555;
+}
+
+.sentinel {
+  height: 1px;
+}
+
+.load-more-container {
+  text-align: right;
+  margin: 1rem;
+}
+
+.load-more-btn {
+  background: none;
+  border: none;
+  color: #555;
+}

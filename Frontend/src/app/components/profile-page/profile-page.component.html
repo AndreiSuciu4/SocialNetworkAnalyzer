@@ -1,0 +1,57 @@
+<div class="content-container">
+  <div class="profile-container">
+    <div class="header"></div>
+
+    <div class="profile-user-info">
+      <img src="user-icon.png" alt="Profile Image" class="profile-image" />
+      <h2>{{profile.fullname}}</h2>
+      <p class="username">{{profile.username}}</p>
+    </div>
+
+    <p-tabMenu [model]="tabs" [(activeItem)]="activeTab"></p-tabMenu>
+
+    <div class="tab-content">
+      <ng-container *ngIf="activeTab.label === 'Posts'">
+        <ng-container *ngFor="let post of posts">
+          <p-card class="tweet-card">
+            <div class="tweet-header">
+              <img src="user-icon.png" class="avatar" />
+              <div>
+                <strong>{{ post.author.fullname }}</strong>
+                <span class="username">{{ post.author.username }}</span>
+                <span class="time">· {{ post.date }}</span>
+              </div>
+            </div>
+
+            <p class="tweet-content">{{ post.content }}</p>
+
+            <div class="tweet-actions">
+              <button *ngIf="isCurrentUser" pButton icon="pi pi-times-circle" class="retweet-button" (click)="deleteTweet(post.id)"></button>
+            </div>
+          </p-card>
+        </ng-container>
+      </ng-container>
+
+      <ng-container *ngIf="activeTab.label === 'Retweets'">
+        <ng-container *ngFor="let post of reposts">
+          <p-card class="tweet-card">
+            <div class="tweet-header">
+              <img src="user-icon.png" class="avatar" />
+              <div>
+                <strong>{{ post.author.fullname }}</strong>
+                <span class="username">{{ post.author.username }}</span>
+                <span class="time">· {{ post.date }}</span>
+              </div>
+            </div>
+
+            <p class="tweet-content">{{ post.content }}</p>
+
+            <div class="tweet-actions">
+              <button *ngIf="isCurrentUser" pButton icon="pi pi-times-circle" class="retweet-button" (click)="deleteRetweet(post.id)"></button>
+            </div>
+          </p-card>
+        </ng-container>
+      </ng-container>
+    </div>
+  </div>
+</div>

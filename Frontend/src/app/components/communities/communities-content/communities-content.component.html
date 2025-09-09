@@ -1,0 +1,7 @@
+<div id="cy" class="cy-container"></div>
+<app-user-details-dialog
+  [open]="dialogOpen"
+  [userMetrics]= "selectedUserMetrics"
+  [username]="selectedUsername"
+  (closed)="onDialogClosed()">
+</app-user-details-dialog>

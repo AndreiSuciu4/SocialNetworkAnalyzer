@@ -1,0 +1,29 @@
+<div class="content-container">
+  <div class="content-header">Home</div>
+
+  <div class="tweet-box">
+    <img src="user-icon.png" alt="Avatar" class="avatar" />
+    <textarea [(ngModel)]="tweetText" placeholder="What’s happening?"></textarea>
+    <div class="tweet-box-footer">
+      <button pButton label="Tweet" (click)="postTweet()" [disabled]="!tweetText.trim()" class="tweet-button"></button>
+      <button pButton label="Generate" (click)="generateTweet()" [disabled]="!tweetText.trim()" class="tweet-button"></button>
+    </div>
+  </div>
+
+  <div class="tweet" *ngFor="let post of posts">
+    <img src="user-icon.png" class="avatar" alt=""/>
+    <div class="tweet-content">
+      <div class="tweet-header">
+        <span (click)="navigateToProfilePage(post.author.id, post.author.username, post.author.fullname)" class="fullname-clickable">{{ post.author.fullname }}</span>
+        <span class="username">{{ post.author.username }} · {{ post.date }}</span>
+      </div>
+      <div class="tweet-text">{{ post.content }}</div>
+    </div>
+    <button *ngIf="post.retweeted === undefined || !post.retweeted" pButton icon="pi pi-share-alt" class="retweet-button" (click)="retweet(post)"></button>
+    <button *ngIf="post.retweeted" pButton icon="pi pi-times-circle" class="retweet-button" (click)="deleteRetweet(post)"></button>
+  </div>
+
+  <div class="load-more-container">
+    <button pButton label="Load more" (click)="loadTweets()" class="p-button-rounded p-button-sm load-more-btn"></button>
+  </div>
+</div>

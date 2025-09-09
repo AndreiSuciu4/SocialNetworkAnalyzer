@@ -1,0 +1,31 @@
+<div class="content-container">
+  <div class="content-header">Followers</div>
+    <p-tabView>
+      <p-tabPanel header="Followers">
+        <div class="users" *ngFor="let user of followers">
+          <div class="user-info">
+            <img src="user-icon.png" alt="Avatar" class="avatar" />
+            <div>
+              <div class="name fullname-clickable" (click)="navigateToProfilePage(user.id, user.username, user.fullname)">{{ user.fullname }}</div>
+              <div class="username">{{ user.username }}</div>
+            </div>
+          </div>
+          <button *ngIf="user.followed === undefined || !user.followed" pButton label="Follow" class="follow-btn" (click)="follow(user)"></button>
+          <button *ngIf="user.followed" pButton label="Unfollow" class="follow-btn" (click)="unfollow(user)"></button>
+        </div>
+      </p-tabPanel>
+
+      <p-tabPanel header="Followings">
+        <div class="users" *ngFor="let user of followings">
+          <div class="user-info">
+            <img src="user-icon.png" alt="Avatar" class="avatar" />
+            <div>
+              <div class="name fullname-clickable" (click)="navigateToProfilePage(user.id, user.username, user.fullname)">{{ user.fullname }}</div>
+              <div class="username">{{ user.username }}</div>
+            </div>
+          </div>
+          <button pButton label="Unfollow" class="follow-btn" (click)="unfollow(user)"></button>
+        </div>
+      </p-tabPanel>
+    </p-tabView>
+</div>

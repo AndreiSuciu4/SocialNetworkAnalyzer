@@ -1,0 +1,9 @@
+.twitter-container {
+  display: flex;
+  flex-direction: row;
+
+  background-color: #26a7de;
+  margin: 0;
+  width: 100%;
+  padding: 0 7rem 0 7rem;
+}

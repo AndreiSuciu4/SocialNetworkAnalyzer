@@ -1,0 +1,72 @@
+.sidebar-container {
+  width: 18rem;
+  padding: 1rem;
+  background-color: white;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  border-right: 1px solid #e6ecf0;
+  height: 100vh;
+  position: sticky;
+  top: 0;
+}
+
+.logo {
+  width: 70px;
+  height: 40px;
+  margin-bottom: 1rem;
+}
+
+.menu-item {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.25rem 0;
+  font-size: 1.1rem;
+  cursor: pointer;
+  color: #0f1419;
+  border-radius: 30px;
+  transition: background 0.2s;
+}
+
+.menu-item:hover {
+  background-color: #e8f5fe;
+}
+
+.sidebar-user {
+  display: flex;
+  align-items: center;
+  margin-top: auto;
+  padding-top: 1rem;
+  border-top: 1px solid #e6ecf0;
+  gap: 0.75rem;
+}
+
+.user-info {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.name {
+  font-weight: bold;
+  font-size: 0.95rem;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.username {
+  font-size: 0.85rem;
+  color: gray;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.logout-button {
+  background: none;
+  border: none;
+  color: #555;
+}

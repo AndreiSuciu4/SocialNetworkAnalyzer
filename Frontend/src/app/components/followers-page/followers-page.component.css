@@ -1,0 +1,35 @@
+:host {
+  display: block;
+}
+
+.p-listbox {
+  background: transparent;
+  border: none;
+}
+
+.users {
+  margin-bottom: 1.2rem;
+}
+
+.user-info {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 0.5rem;
+}
+
+.name {
+  font-weight: bold;
+}
+
+.username {
+  color: gray;
+  font-size: 0.9rem;
+}
+
+.follow-btn {
+  margin-left: auto;
+  border-radius: 20px;
+  height: 30px;
+}
+

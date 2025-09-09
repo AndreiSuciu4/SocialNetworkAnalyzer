@@ -1,0 +1,87 @@
+.profile-container {
+  max-width: 600px;
+  margin: auto;
+  padding: 1rem;
+  font-family: Arial, sans-serif;
+}
+
+.header {
+  height: 15rem;
+  background-color: #2f3336;
+  margin-bottom: -58px;
+}
+
+.profile-user-info {
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+.profile-image {
+  width: 6.5rem;
+  height: 6.5rem;
+  border-radius: 50%;
+  border: 2px solid black;
+  margin-top: -50px;
+}
+
+.username {
+  color: gray;
+}
+
+.joined {
+  font-size: 0.9rem;
+  color: #888;
+}
+
+.follows {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin: 0.5rem 0;
+}
+
+.tab-content {
+  padding: 1rem;
+}
+
+.tweet-card .p-card {
+  margin-bottom: 2rem;
+  border-radius: 1rem;
+}
+
+.tweet-header {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 0.5rem;
+}
+
+.tweet-content {
+  font-size: 1rem;
+  margin: 0.5rem 0;
+}
+
+.retweet-info {
+  font-size: 0.85rem;
+  color: #00ba7c;
+  margin-bottom: 0.5rem;
+}
+
+.tweet-actions {
+  display: flex;
+  justify-content: end;
+  gap: 1rem;
+  margin-top: 0.5rem;
+}
+
+.time {
+  color: gray;
+  font-size: 0.9rem;
+  margin-left: 0.5rem;
+}
+
+.retweet-button {
+  background: none;
+  border: none;
+  color: #555;
+}

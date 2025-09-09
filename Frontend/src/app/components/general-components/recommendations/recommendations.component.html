@@ -1,0 +1,33 @@
+<div class="right-sidebar">
+  <div class="card">
+    <h3>What’s happening</h3>
+    <div class="trend" *ngFor="let hashtag of recommendedHashtags">
+      <span class="hashtag">{{ hashtag }}</span>
+    </div>
+  </div>
+
+  <div class="card">
+    <h3>Who to follow</h3>
+    <div class="suggestion-list">
+      <div class="suggestion" *ngFor="let user of recommendedFollowers">
+        <div class="user-info">
+          <img src="user-icon.png" alt="Avatar" class="avatar" />
+          <div>
+            <div class="name fullname-clickable" (click)="navigateToProfilePage(user.id, user.username, user.fullname)">
+              {{ user.fullname }}
+            </div>
+            <div class="username">{{ user.username }}</div>
+          </div>
+        </div>
+        <button *ngIf="user.followed === undefined || !user.followed"
+                pButton label="Follow" class="follow-btn"
+                (click)="follow(user)">
+        </button>
+        <button *ngIf="user.followed"
+                pButton label="Unfollow" class="follow-btn"
+                (click)="unfollow(user)">
+        </button>
+      </div>
+    </div>
+  </div>
+</div>

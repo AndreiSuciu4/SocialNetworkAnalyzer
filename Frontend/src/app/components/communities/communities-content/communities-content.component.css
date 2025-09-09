@@ -1,0 +1,5 @@
+.cy-container {
+  width: calc(42rem + 350px);
+  height: 100%;
+  background: #fff;
+}

@@ -1,0 +1,23 @@
+<p-dialog
+  *ngIf="userMetrics"
+  [(visible)]="open"
+  (onHide)="closed.emit()"
+  [header]="'Community details for ' + username"
+  [modal]="true"
+  [draggable]="false"
+  [resizable]="false"
+  [dismissableMask]="true"
+  class="metrics-dialog"
+  [baseZIndex]="10000">
+
+  <ng-container *ngIf="userMetrics">
+    <div class="metric"><span>Community</span><strong>{{ userMetrics.communityId }}</strong></div>
+    <div class="metric"><span>PageRank</span><strong>{{ userMetrics.pagerankScore}}</strong></div>
+    <div class="metric"><span>Betweenness</span><strong>{{ userMetrics.betweennessScore}}</strong></div>
+    <div class="metric"><span>Closeness</span><strong>{{ userMetrics.closenessScore}}</strong></div>
+  </ng-container>
+
+  <ng-template pTemplate="footer">
+    <button pButton label="Close" (click)="closed.emit()"></button>
+  </ng-template>
+</p-dialog>

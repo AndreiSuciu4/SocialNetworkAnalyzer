@@ -1,0 +1,37 @@
+<div class="content-container">
+  <div class="search-container">
+    <i class="pi pi-search search-icon"></i>
+    <input type="text" pInputText [(ngModel)]="query"
+           (ngModelChange)="onSearchChange()" placeholder="Search" class="search-bar"/>
+  </div>
+
+
+  <div class="search-result">
+    <h3>People</h3>
+    <div class="users" *ngFor="let user of users">
+      <div class="user-info">
+        <img src="user-icon.png" alt="Avatar" class="avatar" />
+        <div>
+          <div class="name fullname-clickable" (click)="navigateToProfilePage(user.id, user.username, user.fullname)">{{ user.fullname }}</div>
+          <div class="username">{{ user.username }}</div>
+        </div>
+      </div>
+      <button *ngIf="user.followed === undefined || !user.followed" pButton label="Follow" class="follow-btn" (click)="follow(user)"></button>
+      <button *ngIf="user.followed" pButton label="Unfollow" class="follow-btn" (click)="unfollow(user)"></button>
+    </div>
+
+    <h3>Posts</h3>
+    <div class="tweet" *ngFor="let post of posts">
+      <img src="user-icon.png" class="avatar"  alt=""/>
+      <div class="tweet-content">
+        <div class="tweet-header">
+          <span (click)="navigateToProfilePage(post.author.id, post.author.username, post.author.fullname)" class="fullname-clickable">{{ post.author.fullname }}</span>
+          <span class="username">{{ post.author.username }} · {{ post.date }}</span>
+        </div>
+        <div class="tweet-text">{{ post.content }}</div>
+      </div>
+      <button *ngIf="post.retweeted === undefined || !post.retweeted" pButton icon="pi pi-share-alt" class="retweet-button" (click)="retweet(post)"></button>
+      <button *ngIf="post.retweeted" pButton icon="pi pi-times-circle" class="retweet-button" (click)="deleteRetweet(post)"></button>
+    </div>
+  </div>
+</div>
